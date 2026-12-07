@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+    --font-sans: "Inter", sans-serif;
+}
+
+@layer{
+    body{
+        background-color: #1B1B1C;
+       
+    }
+}
+
+
+@utility container{
+    @apply w-[83%] mx-auto;
+}
+
+@utility flb{
+    @apply flex items-center gap-2;
+}
+
+@utility menu-blur-hidden {
+  opacity: 0;
+  visibility: hidden;
+  backdrop-filter: blur(0px);
+  background-color: transparent;
+  transition: opacity 0.3s ease, visibility 0.3s ease, backdrop-filter 0.3s ease, background-color 0.3s ease;
+}
+
+@utility menu-blur-visible {
+  opacity: 1;
+  visibility: visible;
+  backdrop-filter: blur(30px); 
+  background-color: rgba(255, 255, 255, 0.02); 
+  transition: opacity 0.3s ease, visibility 0.3s ease, backdrop-filter 0.3s ease, background-color 0.3s ease;
+}

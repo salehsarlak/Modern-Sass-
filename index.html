@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!--======================= links =======================-->
+    <link rel="stylesheet" href="src/css/output.css">
+    <!--======================= REMIXICONS =======================-->
+     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.9.1/fonts/remixicon.min.css">
+</head>
+
+<body class="px-[20px] lg:px-0 font-sans">
+
+    <!--======================= header =======================-->
+    <header id="MyHeader"
+        class="w-[calc(100%-10px)] z-3 lg:container  duration-300 flex fixed top-[10px] lg:top-[20px] left-[50%] translate-x-[-50%] items-center gap-10  px-[14px] py-[9px] backdrop-blur-3xl rounded-full border-[2px] border-transparent  justify-center ">
+        <!-- 1 -->
+        <div class="w-[25%] lg:w-[20%]">
+            <a href="#"><img class="hidden lg:inline w-[120px] object-cover" src="public/images/logo.png" alt="openbot"></a>
+            <!-- mobile -->
+            <a href="#"><img class="lg:hidden w-[30px] object-cover" src="public/images/logo2.png" alt="openbot"></a>
+        </div>
+        <!-- 2 -->
+        <nav id="MyNac"
+            class="hidden relative  lg:block w-[100%] lg:w-[55%] py-[5px] px-[5px]  rounded-full backdrop-blur-md bg-white/3 border-white/7">
+            <ul class="flex flex-col lg:flex lg:static fixed lg:flex-row right-1/2 lg:right-0 translate-x-1/2 lg:translate-x-0 w-[98%] lg:w-full rounded-md lg:h-fit h-screen  top-[70px]  z-999 justify-between items-center ">
+                <li data-target="news-menu"
+                    class="text-[#979797] nav-item text-[13px] rounded-full px-[10px] py-[5px] hover:backdrop-blur-md hover:bg-white/6 hover: duration-300 font-medium hover:text-white">
+                    <button class="flex gap-1 cursor-pointer items-center" href="#">News<i
+                            class="ri-arrow-down-s-line"></i></button>
+                </li>
+                <li data-target="guide-menu"
+                    class="text-[#979797] nav-item text-[13px] rounded-full px-[10px] py-[5px] hover:backdrop-blur-md hover:bg-white/6 hover: duration-300 font-medium hover:text-white">
+                    <button class="flex gap-1 cursor-pointer items-center" href="#">Guides<i
+                            class="ri-arrow-down-s-line"></i></button>
+                </li>
+                <li data-target="compare-menu"
+                    class="text-[#979797] nav-item text-[13px] rounded-full px-[10px] py-[5px] hover:backdrop-blur-md hover:bg-white/6 hover: duration-300 font-medium hover:text-white">
+                    <button class="flex gap-1 cursor-pointer items-center" href="#">Compare<i
+                            class="ri-arrow-down-s-line"></i></button>
+                </li>
+                <li data-target="plugin-menu"
+                    class="text-[#979797] nav-item text-[13px] rounded-full px-[10px] py-[5px] hover:backdrop-blur-md hover:bg-white/6 hover: duration-300 font-medium hover:text-white">
+                    <button class="flex gap-1 cursor-pointer items-center" href="#">Plugins<i
+                            class="ri-arrow-down-s-line"></i></button>
+                </li>
+                <li data-target="resource-menu"
+                    class="text-[#979797] nav-item text-[13px] rounded-full px-[10px] py-[5px] hover:backdrop-blur-md hover:bg-white/6 hover: duration-300 font-medium hover:text-white">
+                    <button class="flex gap-1 cursor-pointer items-center" href="#">Resource<i
+                            class="ri-arrow-down-s-line"></i></button>
+                </li>
+                <li
+                    class="text-[#979797] nav-item text-[13px] rounded-full px-[10px] py-[5px] hover:backdrop-blur-md hover:bg-white/6 hover: duration-300 font-medium hover:text-white">
+                    <a href="#">For Teams</a>
+                </li>
+                <li
+                    class="text-[#979797] nav-item text-[13px] rounded-full px-[10px] py-[5px] hover:backdrop-blur-md hover:bg-white/6 hover: duration-300 font-medium hover:text-white">
+                    <a href="#">Pricing</a>
+                </li>
+             
+            </ul>
+            
+        </nav>
+        
+        <!-- mainnn -->
+         <div id="CurrentMenu" class="hidden lg:block absolute lg:pointer-events-none overflow-y-auto lg:overflow-y-visible max-h-[calc(100vh-85px)] lg:max-h-none flex  lg:flex-row flex-col gap-y-3 left-[0%] lg:left-[-200px] top-[75px] bg-[#1B1B1C] lg:bg-transparent  p-2 rounded-lg lg:top-[20px]   lg:left-[-300px] w-full lg:w-full lg:top-[10px] z-50">
+                <!-- first -->
+                 <span class="inline lg:hidden text-[#979797c8] text-[13px] font-medium">NEWS</span>
+            <div id="news-menu"
+                class="lg:menu-blur-hidden block w-full  lg:w-[600px] h-fit lg:absolute static top-[50px] right-[300px] backdrop-blur-3xl bg-white/2  rounded-2xl px-[10px] py-[8px] ">
+                <!-- up -->
+                 
+                <div class="h-full flex flex-col lg:flex-row gap-3">
+                    <!-- 1 -->
+                    <article class=" w-full lg:w-[40%] flex flex-col rounded-2xl h-[150px] lg:h-[230px] px-3 py-3 bg-[#245798] ">
+                        <span
+                            class="text-[12px] w-fit font-medium text-white rounded-full px-[10px] py-[5px] bg-black/30">Lasted</span>
+                        <h4 class="mt-auto font-semibold text-[15px] text-white leading-6">OpenBot ReferralProgram:
+                            Invite Friendsand Earn Credit</h4>
+                        <span class="mt-2 text-[12px] font-medium text-[#979797]">Des 2 , 2026</span>
+                    </article>
+                    <!-- 2 -->
+                    <div class=" w-[100%] lg:w-[60%] flex flex-col gap-2 ">
+                        <!-- 1 -->
+                        <a href="">
+                            <article
+                                class="flex items-center gap-4 duration-300 hover:bg-white/2 hover:backdrop-blur-md p-2 rounded-2xl">
+
+                                <img class="w-[45px] p-[2px] rounded-md" src="./public/images/articles/1.webp"
+                                    alt="article">
+                                <!-- titles -->
+                                <div class="flex flex-col ">
+                                    <span class="text-white font-semibold text-[12px]">NEAR Intents × OpenBot - How your
+                                        agents can pay with crypto</span>
+                                    <span class="mt-2 text-[12px] font-medium text-[#979797]">Des 2 , 2026</span>
+                                </div>
+                            </article>
+                        </a>
+                        <!-- 2 -->
+                        <a href="">
+                            <article
+                                class="flex items-center gap-4 duration-300 hover:bg-white/2 hover:backdrop-blur-md p-2 rounded-2xl">
+
+                                <img class="w-[45px] p-[2px] rounded-md" src="./public/images/articles/1.webp"
+                                    alt="article">
+                                <!-- titles -->
+                                <div class="flex flex-col ">
+                                    <span class="text-white font-semibold text-[12px]">Introducing OpenBot: A Shared
+                                        Workspacefor Al Agents</span>
+                                    <span class="mt-2 text-[12px] font-medium text-[#979797]">Sep 1 , 2026</span>
+                                </div>
+                            </article>
+                        </a>
+                        <!-- 3 -->
+                        <a href="">
+                            <article
+                                class="flex items-center gap-4 duration-300 hover:bg-white/2 hover:backdrop-blur-md p-2 rounded-2xl">
+
+                                <img class="w-[45px] p-[2px] rounded-md" src="./public/images/articles/1.webp"
+                                    alt="article">
+                                <!-- titles -->
+                                <div class="flex flex-col ">
+                                    <span class="text-white font-semibold text-[12px]">Introducing OpenBot: A Shared
+                                        Workspacefor Al Agents</span>
+                                    <span class="mt-2 text-[12px] font-medium text-[#979797]">Sep 8 , 2026</span>
+                                </div>
+                            </article>
+                        </a>
+                    </div>
+                </div>
+                <!-- down -->
+                <div class="flex mt-5 justify-between items-center w-full h-[30px] ">
+                    <p class="text-[12px] text-[#979797]">What shipped, and why it matters.</p>
+                    <!-- 2 -->
+                    <a class="flb group rounded-full duration-300 p-2 hover:bg-white/3 text-white text-[12px]"
+                        href="#">All News<i class="ri-arrow-right-long-fill duration-75 group-hover:ml-[1px] "></i></a>
+                </div>
+            </div>
+            <!-- Guide -->
+                 <span class="inline lg:hidden text-[#979797c8] text-[13px] font-medium">GUIDES</span>
+            <div id="guide-menu"
+                class="block lg:menu-blur-hidden w-full lg:w-[600px] h-fit lg:absolute static top-[50px] right-[180px] backdrop-blur-3xl bg-white/2  rounded-2xl px-[10px] py-[8px] ">
+                <!-- up -->
+                <div class="h-full flex flex-col lg:flex-row gap-3">
+                    <!-- 1 -->
+                    <article class="w-full lg:w-[40%] flex flex-col rounded-2xl h-[150px] lg:h-[230px] px-3 py-3 bg-[#9160B5] ">
+                        <span
+                            class="text-[12px] w-fit font-medium text-white rounded-full px-[10px] py-[5px] bg-black/30">Lasted</span>
+                        <h4 class="mt-auto font-semibold text-[15px] text-white leading-6">WhatsApp Al Agent:Talk to
+                            Your OpenBotAgents From WhatsApp</h4>
+                        <span class="mt-2 text-[12px] font-medium text-[#d2d2d2]">Des 4 , 2026</span>
+                    </article>
+                    <!-- 2 -->
+                    <div class="w-full lg:w-[60%] flex flex-col gap-2 ">
+                        <!-- 1 -->
+                        <a href="">
+                            <article
+                                class="flex items-center gap-4 duration-300 hover:bg-white/2 hover:backdrop-blur-md p-2 rounded-2xl">
+
+                                <img class="w-[45px] p-[2px] rounded-md" src="./public/images/articles/2.webp"
+                                    alt="article">
+                                <!-- titles -->
+                                <div class="flex flex-col ">
+                                    <span class="text-white font-semibold text-[12px]">How to Upgrade Your OpenBot
+                                        Hosted Server</span>
+                                    <span class="mt-2 text-[12px] font-medium text-[#979797]">Des 2 , 2026</span>
+                                </div>
+                            </article>
+                        </a>
+                        <!-- 2 -->
+                        <a href="">
+                            <article
+                                class="flex items-center gap-4 duration-300 hover:bg-white/2 hover:backdrop-blur-md p-2 rounded-2xl">
+
+                                <img class="w-[45px] p-[2px] rounded-md" src="./public/images/articles/3.webp"
+                                    alt="article">
+                                <!-- titles -->
+                                <div class="flex flex-col ">
+                                    <span class="text-white font-semibold text-[12px]">Is OpenBot Open Source? License,
+                                        GitHub and Commercial Use</span>
+                                    <span class="mt-2 text-[12px] font-medium text-[#979797]">Sep 1 , 2026</span>
+                                </div>
+                            </article>
+                        </a>
+                        <!-- 3 -->
+                        <a href="">
+                            <article
+                                class="flex items-center gap-4 duration-300 hover:bg-white/2 hover:backdrop-blur-md p-2 rounded-2xl">
+
+                                <img class="w-[45px] p-[2px] rounded-md" src="./public/images/articles/1.webp"
+                                    alt="article">
+                                <!-- titles -->
+                                <div class="flex flex-col ">
+                                    <span class="text-white font-semibold text-[12px]">OpenCode and Codex Errors: What
+                                        They Mean and How to Fix Them</span>
+                                    <span class="mt-2 text-[12px] font-medium text-[#979797]">Sep 8 , 2026</span>
+                                </div>
+                            </article>
+                        </a>
+                    </div>
+                </div>
+                <!-- down -->
+                <div class="flex mt-5 justify-between items-center w-full h-[30px] ">
+                    <p class="text-[12px] text-[#979797]">Learn OpenBot one step at a time.</p>
+                    <!-- 2 -->
+                    <a class="flb group rounded-full duration-300 p-2 hover:bg-white/3 text-white text-[12px]"
+                        href="#">All Guides<i
+                            class="ri-arrow-right-long-fill duration-75 group-hover:ml-[1px] "></i></a>
+                </div>
+            </div>
+            <!-- Compare -->
+                 <span class="inline lg:hidden text-[#979797c8] text-[13px] font-medium">COMPARE</span>
+            <div id="compare-menu"
+                class="block lg:menu-blur-hidden w-full lg:w-[600px] h-fit lg:absolute static  top-[50px] right-[100px] backdrop-blur-3xl bg-white/2  rounded-2xl px-[10px] py-[8px] ">
+                <!-- up -->
+                <div class="h-full flex flex-col lg:flex-row gap-3">
+                    <!-- 1 -->
+                    <article class="w-full lg:w-[40%] flex flex-col rounded-2xl h-[150px] lg:h-[230px] px-3 py-3 bg-[#7B7B7B] ">
+                        <span
+                            class="text-[12px] w-fit font-medium text-white rounded-full px-[10px] py-[5px] bg-black/30">Lasted</span>
+                        <h4 class="mt-auto font-semibold text-[15px] text-white leading-6">OpenBot vs Paperclip:An App,
+                            Not aServer to Set Up</h4>
+                        <span class="mt-2 text-[12px] font-medium text-[#d2d2d2]">Oct 23 , 2026</span>
+                    </article>
+                    <!-- 2 -->
+                    <div class="w-full lg:w-[60%] flex flex-col gap-2 ">
+                        <!-- 1 -->
+                        <a href="">
+                            <article
+                                class="flex items-center gap-4 duration-300 hover:bg-white/2 hover:backdrop-blur-md p-2 rounded-2xl">
+
+                                <img class="w-[45px] p-[2px] rounded-md" src="./public/images/articles/4.webp"
+                                    alt="article">
+                                <!-- titles -->
+                                <div class="flex flex-col ">
+                                    <span class="text-white font-semibold text-[12px]">OpenBot vs Viktor: A Private,
+                                        Local Alternative</span>
+                                    <span class="mt-2 text-[12px] font-medium text-[#979797]">Oct 23 , 2026</span>
+                                </div>
+                            </article>
+                        </a>
+                        <!-- 2 -->
+                        <a href="">
+                            <article
+                                class="flex items-center gap-4 duration-300 hover:bg-white/2 hover:backdrop-blur-md p-2 rounded-2xl">
+
+                                <img class="w-[45px] p-[2px] rounded-md" src="./public/images/articles/2.webp"
+                                    alt="article">
+                                <!-- titles -->
+                                <div class="flex flex-col ">
+                                    <span class="text-white font-semibold text-[12px]">OpenBot vs Instinct: A Private,
+                                        Local Alternative</span>
+                                    <span class="mt-2 text-[12px] font-medium text-[#979797]">Sep 1 , 2026</span>
+                                </div>
+                            </article>
+                        </a>
+                        <!-- 3 -->
+                        <a href="">
+                            <article
+                                class="flex items-center gap-4 duration-300 hover:bg-white/2 hover:backdrop-blur-md p-2 rounded-2xl">
+
+                                <img class="w-[45px] p-[2px] rounded-md" src="./public/images/articles/1.webp"
+                                    alt="article">
+                                <!-- titles -->
+                                <div class="flex flex-col ">
+                                    <span class="text-white font-semibold text-[12px]">OpenCode and Codex Errors: What
+                                        They Mean and How to Fix Them</span>
+                                    <span class="mt-2 text-[12px] font-medium text-[#979797]">Sep 8 , 2026</span>
+                                </div>
+                            </article>
+                        </a>
+                    </div>
+                </div>
+                <!-- down -->
+                <div class="flex mt-5 justify-between items-center w-full h-[30px] ">
+                    <p class="text-[12px] text-[#979797]">How OpenBot differs from other agent apps.</p>
+                    <!-- 2 -->
+                    <a class="flb w-[50%] text-end group rounded-full duration-300 p-2 hover:bg-white/3 text-white text-[12px]"
+                        href="#">All comparisons<i
+                            class="ri-arrow-right-long-fill duration-75 group-hover:ml-[1px] "></i></a>
+                </div>
+            </div>
+            <!-- Plugins -->
+                 <span class="inline lg:hidden text-[#979797c8] text-[13px] font-medium">PLUGINS</span>
+            <div id="plugin-menu"
+                class="block lg:menu-blur-hidden w-full lg:w-[600px] h-fit static lg:absolute top-[50px] right-[100px] backdrop-blur-3xl bg-white/2  rounded-2xl px-[10px] py-[8px] ">
+                <!-- wrapper -->
+                <div class="w-full h-full grid lg:grid-cols-2 grid-cols-1 grid-rows-3 gap-x-8 gap-y-4">
+                    <!-- 1 -->
+                    <a href="#"
+                        class="flex w-full group items-center gap-4 duration-300 hover:bg-white/2 hover:backdrop-blur-md p-2 rounded-2xl">
+
+                        <div
+                            class="min-w-[40px] group-hover:scale-104 duration-200 max-w-[40px] h-[40px] rounded-md flex items-center justify-center bg-[#1E7E5C] ">
+                            <i class="ri-figma-line text-white"></i>
+                        </div>
+                        <!-- titles -->
+                        <div class="flex flex-col  gap-[2px] ">
+                            <span class="text-white font-semibold text-[14px]">Avea</span>
+                            <span class=" text-[12px] font-medium text-[#979797]">Aave data and transactions</span>
+                        </div>
+                    </a>
+                    <!-- 2 -->
+                    <a href="#"
+                        class="flex w-full group items-center gap-4 duration-300 hover:bg-white/2 hover:backdrop-blur-md p-2 rounded-2xl">
+
+                        <div
+                            class="min-w-[40px] group-hover:scale-104 duration-200 max-w-[40px] h-[40px] rounded-md flex items-center justify-center bg-[#B88ED5] ">
+                            <i class="ri-earth-line text-white text-[19px]"></i>
+                        </div>
+                        <!-- titles -->
+                        <div class="flex flex-col gap-[2px] ">
+                            <span class="text-white font-semibold text-[14px]">Ertiha</span>
+                            <span class=" text-[12px] font-medium text-[#979797]">Designs, assets and exports</span>
+                        </div>
+                    </a>
+                    <!-- 3 -->
+                    <a href="#"
+                        class="flex w-full group items-center gap-4 duration-300 hover:bg-white/2 hover:backdrop-blur-md p-2 rounded-2xl">
+
+                        <div
+                            class="min-w-[40px] group-hover:scale-104 duration-200 max-w-[40px] h-[40px] rounded-md flex items-center justify-center bg-[#E68927] ">
+                            <i class="ri-whatsapp-line text-white text-[19px]"></i>
+                        </div>
+                        <!-- titles -->
+                        <div class="flex flex-col gap-[2px] ">
+                            <span class="text-white font-semibold text-[14px]">WhatsApp</span>
+                            <span class=" text-[12px] font-medium text-[#979797]">Docs and knowledge base</span>
+                        </div>
+                    </a>
+                    <!-- 4 -->
+                    <a href="#"
+                        class="flex w-full group items-center gap-4 duration-300 hover:bg-white/2 hover:backdrop-blur-md p-2 rounded-2xl">
+
+                        <div
+                            class="min-w-[40px] group-hover:scale-104 duration-200 max-w-[40px] h-[40px] rounded-md flex items-center justify-center bg-[#BA6159] ">
+                            <i class="ri-chat-ai-fill text-white text-[19px]"></i>
+                        </div>
+                        <!-- titles -->
+                        <div class="flex flex-col gap-[2px] ">
+                            <span class="text-white font-semibold text-[14px]">Chatzi</span>
+                            <span class=" text-[12px] font-medium text-[#979797]">Issues and project triage</span>
+                        </div>
+                    </a>
+                    <!-- 5 -->
+                    <a href="#"
+                        class="flex w-full group items-center gap-4 duration-300 hover:bg-white/2 hover:backdrop-blur-md p-2 rounded-2xl">
+
+                        <div
+                            class="min-w-[40px] group-hover:scale-104 duration-200 max-w-[40px] h-[40px] rounded-md flex items-center justify-center bg-[#174D7F] ">
+                            <i class="ri-scroll-to-bottom-fill text-white text-[19px]"></i>
+                        </div>
+                        <!-- titles -->
+                        <div class="flex flex-col gap-[2px] ">
+                            <span class="text-white font-semibold text-[14px]">Egma</span>
+                            <span class=" text-[12px] font-medium text-[#979797]">Designs and prototypes</span>
+                        </div>
+                    </a>
+                    <!-- 6 -->
+                    <a href="#"
+                        class="flex w-full group items-center gap-4 duration-300 hover:bg-white/2 hover:backdrop-blur-md p-2 rounded-2xl">
+
+                        <div
+                            class="min-w-[40px] group-hover:scale-104 duration-200 max-w-[40px] h-[40px] rounded-md flex items-center justify-center bg-[#DE336E] ">
+                            <i class="ri-diamond-line text-white text-[19px]"></i>
+                        </div>
+                        <!-- titles -->
+                        <div class="flex flex-col gap-[2px] ">
+                            <span class="text-white font-semibold text-[14px]">Obsidian</span>
+                            <span class=" text-[12px] font-medium text-[#979797]">Notes in your vault</span>
+                        </div>
+                    </a>
+                </div>
+                <!-- down -->
+                <div class="flex mt-5 justify-between items-center w-full h-[30px] ">
+                    <p class="text-[12px] text-[#979797]">Apps and skills an agent can use.</p>
+                    <!-- 2 -->
+                    <a class="flb group rounded-full duration-300 p-2 hover:bg-white/3 text-white text-[12px]"
+                        href="#">Browse plugins<i
+                            class="ri-arrow-right-long-fill duration-75 group-hover:ml-[1px] "></i></a>
+                </div>
+            </div>
+            <!-- Resource -->
+                 <span class="inline lg:hidden text-[#979797c8] text-[13px] font-medium">RESOURCES</span>
+            <div id="resource-menu"
+                class=" block lg:menu-blur-hidden w-full lg:w-[600px] h-fit static lg:absolute top-[50px] right-[-120px] backdrop-blur-3xl bg-white/2  rounded-2xl px-[10px] py-[8px] ">
+                <!-- wrapper -->
+                <div class="w-full h-full grid grid-cols-1 lg:grid-cols-2 grid-rows-3 gap-x-8 gap-y-4">
+                    <!-- 1 -->
+                    <a href="#"
+                        class="flex w-full group items-center gap-4 duration-300 hover:bg-white/2 hover:backdrop-blur-md p-2 rounded-2xl">
+
+                        <div
+                            class="min-w-[40px] group-hover:scale-104 duration-200 max-w-[40px] h-[40px] rounded-md flex items-center justify-center bg-[#6C75D8] ">
+                            <i class="ri-cloud-line text-white text-[19px]"></i>
+                        </div>
+                        <!-- titles -->
+                        <div class="flex flex-col gap-[2px] ">
+                            <span class="text-white font-semibold text-[14px]">Download</span>
+                            <span class=" text-[12px] font-medium text-[#979797]">macOS, Windows and Linux</span>
+                        </div>
+                    </a>
+                    <!-- 2 -->
+                    <a href="#"
+                        class="flex w-full group items-center gap-4 duration-300 hover:bg-white/2 hover:backdrop-blur-md p-2 rounded-2xl">
+
+                        <div
+                            class="min-w-[40px] group-hover:scale-104 duration-200 max-w-[40px] h-[40px] rounded-md flex items-center justify-center bg-[#EC265A] ">
+                            <i class="ri-chat-1-fill text-white text-[19px]"></i>
+                        </div>
+                        <!-- titles -->
+                        <div class="flex flex-col gap-[2px] ">
+                            <span class="text-white font-semibold text-[14px]">Community</span>
+                            <span class=" text-[12px] font-medium text-[#979797]">Talk with us on Discord</span>
+                        </div>
+                    </a>
+                    <!-- 3 -->
+                    <a href="#"
+                        class="flex w-full group items-center gap-4 duration-300 hover:bg-white/2 hover:backdrop-blur-md p-2 rounded-2xl">
+
+                        <div
+                            class="min-w-[40px] group-hover:scale-104 duration-200 max-w-[40px] h-[40px] rounded-md flex items-center justify-center bg-[#E68927] ">
+                            <img class="w-full h-full" src="./public/images/logo2.png" alt="">
+                        </div>
+                        <!-- titles -->
+                        <div class="flex flex-col gap-[2px] ">
+                            <span class="text-white font-semibold text-[14px]">Brand</span>
+                            <span class=" text-[12px] font-medium text-[#979797]">The logo as SVG and PNG</span>
+                        </div>
+                    </a>
+                    <!-- 4 -->
+                    <a href="#"
+                        class="flex w-full group items-center gap-4 duration-300 hover:bg-white/2 hover:backdrop-blur-md p-2 rounded-2xl">
+
+                        <div
+                            class="min-w-[40px] group-hover:scale-104 duration-200 max-w-[40px] h-[40px] rounded-md flex items-center justify-center bg-[#E66B39] ">
+                            <i class="ri-loop-left-line text-white text-[19px]"></i>
+                        </div>
+                        <!-- titles -->
+                        <div class="flex flex-col gap-[2px] ">
+                            <span class="text-white font-semibold text-[14px]">Status</span>
+                            <span class=" text-[12px] font-medium text-[#979797]">Is the service up</span>
+                        </div>
+                    </a>
+                    <!-- 5 -->
+                    <a href="#"
+                        class="flex w-full group items-center gap-4 duration-300 hover:bg-white/2 hover:backdrop-blur-md p-2 rounded-2xl">
+
+                        <div
+                            class="min-w-[40px] group-hover:scale-104 duration-200 max-w-[40px] h-[40px] rounded-md flex items-center justify-center bg-[#908CC4] ">
+                            <i class="ri-scroll-to-bottom-fill text-white text-[19px]"></i>
+                        </div>
+                        <!-- titles -->
+                        <div class="flex flex-col gap-[2px] ">
+                            <span class="text-white font-semibold text-[14px]">Documentation</span>
+                            <span class=" text-[12px] font-medium text-[#979797]">Set up and use OpenBot</span>
+                        </div>
+                    </a>
+                    <!-- 6 -->
+                    <a href="#"
+                        class="flex w-full group items-center gap-4 duration-300 hover:bg-white/2 hover:backdrop-blur-md p-2 rounded-2xl">
+
+                        <div
+                            class="min-w-[40px] group-hover:scale-104 duration-200 max-w-[40px] h-[40px] rounded-md flex items-center justify-center bg-[#DE336E] ">
+                            <i class="ri-diamond-line text-white text-[19px]"></i>
+                        </div>
+                        <!-- titles -->
+                        <div class="flex flex-col gap-[2px] ">
+                            <span class="text-white font-semibold text-[14px]">Obsidian</span>
+                            <span class=" text-[12px] font-medium text-[#979797]">Notes in your vault</span>
+                        </div>
+                    </a>
+                </div>
+                <!-- down -->
+                <div class="flex mt-5 justify-between items-center w-full h-[30px] ">
+                    <p class="text-[12px] text-[#979797]">OpenBot’s source code is available on GitHub.</p>
+                    <!-- 2 -->
+                    <a class="flb group w-[50%] rounded-full duration-300 p-2 hover:bg-white/3 text-white text-[12px]"
+                        href="#">Source code<i
+                            class="ri-arrow-right-long-fill duration-75 group-hover:ml-[1px] "></i></a>
+                </div>
+            </div>
+            <!-- buttons -->
+             <a class="flb w-full lg:hidden inline rounded-2xl border-[1px] border-white/7 text-[15px] text-white font-medium justify-between py-[15px] px-[20px]  mt-3 items-center " href="">For Teams<i class="ri-arrow-right-long-fill text-[#979797]"></i></a>
+             <a class="flb w-full lg:hidden inline rounded-2xl border-[1px] border-white/7 text-[15px]  text-white font-medium justify-between py-[15px] px-[20px] mt-1 items-center " href="">Pricing<i class="ri-arrow-right-long-fill text-[#979797]"></i></a>
+             <!-- wrapper -->
+              <div class="flb justify-center mb-4 lg:hidden">
+                <a href="#" class=" bg-[#f0f0f0] px-[19px] w-[50%] justify-center flb text-[13px] font-medium py-[9px] rounded-full"><i
+                    class="ri-download-cloud-line"></i>Download</a>
+                    <!-- 2 -->
+                    <a class=" rounded-full  lg:flex px-[10px] py-[9px] flb justify-center w-[50%] text-white font-medium text-[14px] backdrop-blur-lg bg-white/10 border-[2px] border-white/7 hover:bg-white/13 cursor-pointer">App<i class="ri-arrow-right-long-fill"></i></a>
+              </div>
+         </div>
+        <!-- 3 -->
+        <div class="w-[70%] lg:w-[25%] relative flex items-center justify-center gap-3">
+            <!-- 1 -->
+            <button id="LanButton"class=" hidden lg:flex rounded-full text-white font-medium text-[14px] px-[15px] py-[9px] flb gap-[5px] backdrop-blur-lg bg-white/10 border-[2px] border-white/7 hover:bg-white/13 cursor-pointer"><i class="ri-global-line"></i>En<i class="ri-arrow-down-s-line"></i></button>
+                    <!-- mobile -->
+                     <button id="MolanButton"
+                class="inline lg:hidden rounded-full px-[10px] py-[5px] flb backdrop-blur-lg bg-white/10 border-[2px] border-white/7 hover:bg-white/13 cursor-pointer lg:hidden text-white font-medium text-[19px]"><i class="ri-global-line"></i></button>
+            <!-- 2 -->
+            <a href="#" class=" bg-[#f0f0f0] px-[19px] flb text-[13px] font-medium py-[9px] rounded-full"><i
+                    class="ri-download-cloud-line"></i>Download</a>
+            <!-- 3 -->
+            <a
+                class=" rounded-full hidden lg:flex px-[10px] py-[9px] flb text-white font-medium text-[14px] backdrop-blur-lg bg-white/10 border-[2px] border-white/7 hover:bg-white/13 cursor-pointer">App<i
+                    class="ri-arrow-right-long-fill"></i></a>
+                <!-- Menu Button -->
+                 <button id="NavButton" class="inline lg:hidden text-white font-medium text-[14px] px-[10px] py-[5px] flex items-center justify-center justify-center rounded-full backdrop-blur-lg bg-white/10 border-[2px] border-white/7 hover:bg-white/13 cursor-pointer"><i class="ri-menu-line"></i></button>
+                 <button id="CloseButton" class="hidden lg:hidden text-white font-medium text-[14px] px-[10px] py-[5px] flex items-center justify-center justify-center rounded-full backdrop-blur-lg bg-white/10 border-[2px] border-white/7 hover:bg-white/13 cursor-pointer"><i class="ri-close-large-line"></i></button>
+            <!-- popup -->
+             <div id="LanContainer" class="hidden min-w-[200px] h-fit absolute top-[60px] right-[100px] lg:right-[140px] backdrop-blur-xl py-3 px-1 rounded-2xl border-[1px] border-white/7 h-[500px] bg-[#161616cc]">
+                <ul class="flex flex-col gap-3">
+                    <li class="w-full rounded-lg hover:bg-white/3 py-[10px] px-[7px]"><a class="flb text-white text-[14px] font-light" href=""><i class="ri-flag-line"></i>English</a></li>
+                    <li class="w-full rounded-lg hover:bg-white/3 py-[10px] px-[7px]"><a class="flb text-white text-[14px] font-light" href=""><i class="ri-flag-line"></i>العربية</a></li>
+                    <li class="w-full rounded-lg hover:bg-white/3 py-[10px] px-[7px]"><a class="flb text-white text-[14px] font-light" href=""><i class="ri-flag-line"></i>Deutsch</a></li>
+                    <li class="w-full rounded-lg hover:bg-white/3 py-[10px] px-[7px]"><a class="flb text-white text-[14px] font-light" href=""><i class="ri-flag-line"></i>Español</a></li>
+                    <li class="w-full rounded-lg hover:bg-white/3 py-[10px] px-[7px]"><a class="flb text-white text-[14px] font-light" href=""><i class="ri-flag-line"></i>Français</a></li>
+                    <li class="w-full rounded-lg hover:bg-white/3 py-[10px] px-[7px]"><a class="flb text-white text-[14px] font-light" href=""><i class="ri-flag-line"></i>עברית</a></li>
+                    <li class="w-full rounded-lg hover:bg-white/3 py-[10px] px-[7px]"><a class="flb text-white text-[14px] font-light" href=""><i class="ri-flag-line"></i>日本語</a></li>
+                    <li class="w-full rounded-lg hover:bg-white/3 py-[10px] px-[7px]"><a class="flb text-white text-[14px] font-light" href=""><i class="ri-flag-line"></i>Nederlands</a></li>
+                    <li class="w-full rounded-lg hover:bg-white/3 py-[10px] px-[7px]"><a class="flb text-white text-[14px] font-light" href=""><i class="ri-flag-line"></i>Português (Brasil)</a></li>
+
+                </ul>
+
+                 
+             </div>
+        </div>
+
+    </header>
+
+    <main class="h-[1200px]">
+        
+    </main>
+
+    <!--======================= header's scripts =======================-->
+    <script src="./src/js/menu.js"></script>
+</body>
+
+</html>
