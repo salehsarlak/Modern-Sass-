@@ -11,11 +11,11 @@
      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.9.1/fonts/remixicon.min.css">
 </head>
 
-<body class="px-[20px] lg:px-0 font-sans">
+<body class="lg:px-0 font-sans">
 
     <!--======================= header =======================-->
     <header id="MyHeader"
-        class="w-[calc(100%-10px)] z-3 lg:container  duration-300 flex fixed top-[10px] lg:top-[20px] left-[50%] translate-x-[-50%] items-center gap-10  px-[14px] py-[9px] backdrop-blur-3xl rounded-full border-[2px] border-transparent  justify-center ">
+        class="w-[calc(100%-10px)] transition-opacity z-3 lg:container  duration-300 flex fixed top-[10px] lg:top-[20px] left-[50%] translate-x-[-50%] items-center gap-10  px-[14px] py-[9px] backdrop-blur-3xl rounded-full border-[2px] border-transparent  justify-center ">
         <!-- 1 -->
         <div class="w-[25%] lg:w-[20%]">
             <a href="#"><img class="hidden lg:inline w-[120px] object-cover" src="public/images/logo.png" alt="openbot"></a>
@@ -65,11 +65,11 @@
         </nav>
         
         <!-- mainnn -->
-         <div id="CurrentMenu" class="hidden lg:block absolute lg:pointer-events-none overflow-y-auto lg:overflow-y-visible max-h-[calc(100vh-85px)] lg:max-h-none flex  lg:flex-row flex-col gap-y-3 left-[0%] lg:left-[-200px] top-[75px] bg-[#1B1B1C] lg:bg-transparent  p-2 rounded-lg lg:top-[20px]   lg:left-[-300px] w-full lg:w-full lg:top-[10px] z-50">
+         <div id="CurrentMenu" class="hidden lg:block absolute lg:pointer-events-none overflow-y-auto lg:overflow-y-visible max-h-[calc(100vh-85px)] lg:max-h-none flex  lg:flex-row flex-col gap-y-3 left-[0%] lg:left-[-200px] top-[75px] lg:bg-none bg-[#1B1B1C] lg:bg-transparent  p-2 rounded-lg lg:top-[20px]   lg:left-[-300px] w-full lg:w-full lg:top-[10px] z-50">
                 <!-- first -->
                  <span class="inline lg:hidden text-[#979797c8] text-[13px] font-medium">NEWS</span>
             <div id="news-menu"
-                class="lg:menu-blur-hidden block w-full  lg:w-[600px] h-fit lg:absolute static top-[50px] right-[300px] backdrop-blur-3xl bg-white/2  rounded-2xl px-[10px] py-[8px] ">
+                class="lg:menu-blur-hidden block w-full  lg:w-[600px] h-fit lg:absolute static top-[50px] right-[300px]  !bg-[#171718]/99.5 !backdrop-blur-3xl rounded-2xl px-[10px] border-[1px] border-[#ffffff12] py-[8px] ">
                 <!-- up -->
                  
                 <div class="h-full flex flex-col lg:flex-row gap-3">
@@ -141,7 +141,7 @@
             <!-- Guide -->
                  <span class="inline lg:hidden text-[#979797c8] text-[13px] font-medium">GUIDES</span>
             <div id="guide-menu"
-                class="block lg:menu-blur-hidden w-full lg:w-[600px] h-fit lg:absolute static top-[50px] right-[180px] backdrop-blur-3xl bg-white/2  rounded-2xl px-[10px] py-[8px] ">
+                class="block lg:menu-blur-hidden w-full lg:w-[600px] h-fit lg:absolute static top-[50px] right-[180px] backdrop-blur-sm !bg-[#171718]/99.5  rounded-2xl px-[10px] py-[8px] border-[1px] border-[#ffffff12] ">
                 <!-- up -->
                 <div class="h-full flex flex-col lg:flex-row gap-3">
                     <!-- 1 -->
@@ -213,7 +213,7 @@
             <!-- Compare -->
                  <span class="inline lg:hidden text-[#979797c8] text-[13px] font-medium">COMPARE</span>
             <div id="compare-menu"
-                class="block lg:menu-blur-hidden w-full lg:w-[600px] h-fit lg:absolute static  top-[50px] right-[100px] backdrop-blur-3xl bg-white/2  rounded-2xl px-[10px] py-[8px] ">
+                class="block lg:menu-blur-hidden w-full lg:w-[600px] h-fit lg:absolute static  top-[50px] right-[100px] backdrop-blur-3xl !bg-[#171718]/99.5  rounded-2xl px-[10px] py-[8px] border-[1px] border-[#ffffff12] ">
                 <!-- up -->
                 <div class="h-full flex flex-col lg:flex-row gap-3">
                     <!-- 1 -->
@@ -285,7 +285,7 @@
             <!-- Plugins -->
                  <span class="inline lg:hidden text-[#979797c8] text-[13px] font-medium">PLUGINS</span>
             <div id="plugin-menu"
-                class="block lg:menu-blur-hidden w-full lg:w-[600px] h-fit static lg:absolute top-[50px] right-[100px] backdrop-blur-3xl bg-white/2  rounded-2xl px-[10px] py-[8px] ">
+                class="block lg:menu-blur-hidden w-full lg:w-[600px] h-fit static lg:absolute top-[50px] right-[100px] backdrop-blur-3xl !bg-[#171718]/99.5  rounded-2xl px-[10px] py-[8px] border-[1px] border-[#ffffff12] ">
                 <!-- wrapper -->
                 <div class="w-full h-full grid lg:grid-cols-2 grid-cols-1 grid-rows-3 gap-x-8 gap-y-4">
                     <!-- 1 -->
@@ -385,7 +385,7 @@
             <!-- Resource -->
                  <span class="inline lg:hidden text-[#979797c8] text-[13px] font-medium">RESOURCES</span>
             <div id="resource-menu"
-                class=" block lg:menu-blur-hidden w-full lg:w-[600px] h-fit static lg:absolute top-[50px] right-[-120px] backdrop-blur-3xl bg-white/2  rounded-2xl px-[10px] py-[8px] ">
+                class=" block lg:menu-blur-hidden w-full lg:w-[600px] h-fit static lg:absolute top-[50px] right-[-120px] backdrop-blur-3xl !bg-[#171718]/99.5  rounded-2xl px-[10px] py-[8px] border-[1px] border-[#ffffff12] ">
                 <!-- wrapper -->
                 <div class="w-full h-full grid grid-cols-1 lg:grid-cols-2 grid-rows-3 gap-x-8 gap-y-4">
                     <!-- 1 -->
@@ -531,8 +531,81 @@
 
     </header>
 
-    <main class="h-[1200px]">
-        
+    <!--======================= Main =======================-->
+    <main class=" container mt-35 lg:mt-45">
+        <!-- ! -->
+         <img class="w-[309px] hidden lg:block absolute top-0 right-40" src="./public/images/hero.png" alt="">
+         <!-- ! -->
+        <!--======================= Hero Section =======================-->
+        <div class="w-full z-50 flex flex-col items-center">
+            <!-- devices -->
+             <div class="w-full lg:w-[550px] flb  bg-white/10 backdrop-blur-md px-[10px] py-[5px] rounded-full border-[2px] border-white/3">
+                <span class="text-[#141414] text-[7px] font-black bg-[#f0f0f0] flb justify-center w-fit px-[5px] lg:px-[10px] py-[6px] rounded-2xl">NEW</span>
+                <ul class="flb gap-[2px] lg:gap-3 justify-between w-full ">
+                    <li class="text-[#979797] hidden lg:inline ml-2 text-[11px]">Available on</li>
+                    <li class="font-medium flb gap-[4px]  text-white text-[10px] lg:text-[11px] "><i class="ri-apple-line"></i>MacOS</li>
+                    <li class="font-medium flb gap-[4px]  text-white text-[10px] lg:text-[11px] "><i class="ri-windows-fill"></i>Windows</li>
+                    <li class="font-medium flb gap-[4px]  text-white text-[10px] lg:text-[11px] "><i class="ri-ubuntu-fill"></i>Linux</li>
+                    <li class="font-medium flb gap-[4px]  text-white text-[10px] lg:text-[11px] "><i class="ri-apple-fill"></i></i>iOS</li>
+                    <li class="font-medium flb gap-[4px]  text-white text-[10px] lg:text-[11px] "><i class="ri-android-line"></i>Android</li>
+                </ul>
+             </div>
+             <!-- title -->
+              <h1 class="flb gap-3 lg:gap-8 text-[35px] lg:text-[95px] mt-6 text-white font-medium">Meet<img class="w-[50px] lg:w-[100px]" src="./public/images/logo2.png" alt="">OpenBot</h1>
+              <!-- paragraph -->
+               <p class="w-full lg:w-[61%] leading-8 mx-auto mt-[15px] lg:mt-7 text-[16px] lg:text-[20px] text-[#dcdcdc] text-center lg:text-center">Run <span class="flb font-semibold inline-flex text-white"><i class="ri-openai-fill"></i>Codex</span>, <span class="flb text-white font-semibold inline-flex"><i class="ri-claude-line text-[#D97757] font-medium "></i>Claude</span>, <span class="flb text-white font-semibold inline-flex"><i class="ri-gemini-fill text-[#8E75B2]"></i>Gemini</span>, <span class="text-white flb font-semibold inline-flex"><i class="ri-grok-ai-fill"></i>Grok</span> and your own models in one persistent workspace. Agents hand off work, use tools and collaborate with your real teammates. Free for personal use.</p>
+               <!-- Buttons -->
+                <div class="lg:flex relative lg:items-center gap-3 mt-10 ">
+                    <!-- 1 -->
+                     <div class="w-[300px] px-[5px] bg-[#f0f0f0] items-center justify-center rounded-full h-[48px] flex">
+                     <a class="flb font-medium w-[80%] justify-center text-[#141414]"><i class="ri-windows-fill text-[18px]"></i>Download for windows</a>
+                     <button id="DeviceButton" class="w-[20%] cursor-pointer flb border-l-1 border-black/20 h-full justify-center "><i class="ri-arrow-down-s-line"></i></button>
+                     </div>
+                     <!-- 2 -->
+                     <a class="flb border border-[#ffffff2e]  text-[15px] justify-center text-white font-medium h-[48px] backdrop-blur-md bg-white/10 w-full mt-2 lg:mt-0 lg:w-[150px] rounded-full" href=""><i class="ri-chat-1-fill"></i>Contact</a>
+
+                     <!-- popup -->
+                      <div id="DeviceMenu" class="bg-[#1A1A1A] z-40 hidden absolute top-[60px] left-1 px-[5px] py-[10px] w-[288px] border-[1.7px] border-[#ffffff0b] h-[370px] rounded-2xl">
+                        <!-- 1 -->
+                         <ul class="w-full flex flex-col gap-1 ">
+                            <!-- 1 -->
+                            <li class="flb rounded-2xl items-center duration-500 px-[20px] py-[10px] hover:bg-[#202020] justify-between"><a class="flb text-[13px] font-medium text-[#dcdcdc]" href=""><i class="text-[15px] ri-apple-fill"></i>macOS . Apple silicon</a><span class="text-[9px] text-[#979797] mt-1">AVAILABLE</span></li>
+                            <!-- 2 -->
+                            <li class="flb rounded-2xl items-center duration-500 px-[20px] py-[10px] hover:bg-[#202020] justify-between"><a class="flb text-[13px] font-medium text-[#dcdcdc]" href=""><i class="text-[15px] ri-apple-fill"></i>macOS . Intel</a><span class="text-[9px] text-[#979797] mt-1">AVAILABLE</span></li>
+                            <!-- 3 -->
+                            <li class="flb rounded-2xl items-center duration-500 px-[20px] py-[10px] hover:bg-[#202020] justify-between"><a class="flb text-[13px] font-medium text-[#dcdcdc]" href=""><i class="text-[15px] ri-windows-fill"></i>Windows</a><span class="text-[9px] text-[#979797] mt-1">AVAILABLE</span></li>
+                            <!-- 4 -->
+                            <li class="flb rounded-2xl items-center duration-500 px-[20px] py-[10px] hover:bg-[#202020] justify-between"><a class="flb text-[13px] font-medium text-[#dcdcdc]" href=""><i class="ri-coreos-line"></i>Linux</a><span class="text-[9px] text-[#979797] mt-1">AVAILABLE</span></li>
+                         </ul>
+                         <!--  -->
+                         <hr class="w-[90%] mx-auto my-[5px] text-[#ffffff0b]">
+                         <!-- text -->
+                          <span class="text-[#979797] ml-[20px] text-[7px]">PHONE APPS</span>
+                          <!-- 2 -->
+                           <ul class="w-full flex flex-col gap-1 ">
+                            <!-- 1 -->
+                            <li class="flb rounded-2xl items-center duration-500 px-[20px] py-[10px] hover:bg-[#202020] justify-between"><a class="flb text-[13px] font-medium text-[#dcdcdc]" href=""><i class="text-[15px] ri-apple-fill"></i>iPhone</a><span class="text-[9px] text-[#979797] mt-1">AVAILABLE</span></li>
+                            <!-- 2 -->
+                            <li class="flb rounded-2xl items-center duration-500 px-[20px] py-[10px] hover:bg-[#202020] justify-between"><a class="flb text-[13px] font-medium text-[#dcdcdc]" href=""><i class="ri-google-play-fill"></i>Android . Google Play</a><span class="text-[9px] text-[#979797] mt-1">AVAILABLE</span></li>
+                            <!-- 3 -->
+                            <li class="flb rounded-2xl items-center duration-500 px-[20px] py-[10px] hover:bg-[#202020] justify-between"><a class="flb text-[13px] font-medium text-[#dcdcdc]" href=""><i class="ri-android-fill"></i>Android . APK</a><span class="text-[9px] text-[#979797] mt-1">AVAILABLE</span></li>
+                         </ul>
+                      </div>
+
+                </div>
+                <!-- img -->
+                 <img class="w-[1050px] mt-10 lg:mt-15 shadow-[#E9709A] shadow-2xl rounded-2xl z-30" src="./public/images/hero (2).png" alt="">
+        </div>
+
+
+
+
+
+
+
+
+
+
     </main>
 
     <!--======================= header's scripts =======================-->

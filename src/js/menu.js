@@ -6,7 +6,7 @@ const NavItem = document.querySelectorAll('.nav-item');
 NavItem.forEach((item)=>{
     const targetId = item.getAttribute('data-target');
     const TargetMenu = document.getElementById(targetId);
-
+    const Curr = document.getElementById('CurrentMenu');
     if (!TargetMenu) return;
 
     let CloseTimeout;
@@ -15,7 +15,8 @@ NavItem.forEach((item)=>{
         clearTimeout(CloseTimeout);
         TargetMenu.classList.remove('lg:menu-blur-hidden');
         TargetMenu.classList.add('lg:menu-blur-visible');
-        item.setAttribute('aria-extanded' , true);
+        TargetMenu.classList.add('pointer-events-auto');
+        item.setAttribute('aria-expanded' , true);
     }
 
 
@@ -23,18 +24,17 @@ NavItem.forEach((item)=>{
         CloseTimeout = setTimeout(() => {
             
             TargetMenu.classList.remove('lg:menu-blur-visible');
+            TargetMenu.classList.remove('pointer-events-auto');
             TargetMenu.classList.add('lg:menu-blur-hidden');
-            item.setAttribute('aria-extanded' , false);
+            item.setAttribute('aria-expanded' , false);
 
         }, 100);
     }
 
     item.addEventListener('mouseenter' , OpenMenu);
     item.addEventListener('mouseleave' , CloseMenu);
-
     TargetMenu.addEventListener('mouseenter' , OpenMenu);
     TargetMenu.addEventListener('mouseleave' , CloseMenu);
-
 })
 
 /* ======================= Mobile Menu ======================= */
@@ -93,6 +93,25 @@ window.addEventListener('DOMContentLoaded' ,()=>{
 
     
 })
+
+/* ======================= Device Menu ======================= */
+const DeviceButton = document.getElementById('DeviceButton');
+const DeviceMenu = document.getElementById('DeviceMenu');
+
+DeviceButton.addEventListener('click' , ()=>{
+    DeviceMenu.classList.toggle('hidden');
+})
+
+close
+
+    document.addEventListener('click' , (e)=>{
+    if(!DeviceButton.contains(e.target) && !DeviceMenu.contains(e.target)){
+        DeviceMenu.classList.remove('block');
+        DeviceMenu.classList.add('hidden');
+
+    }
+})
+
 
 
 

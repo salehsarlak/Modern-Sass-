@@ -14,8 +14,13 @@
 }
 
 
-@utility container{
-    @apply w-[83%] mx-auto;
+@utility container {
+    width: 90%;
+    margin-inline: auto;
+
+    @variant lg {
+        width: 83%;
+    }
 }
 
 @utility flb{
