@@ -11,10 +11,6 @@
 
 <br/>
 
-![Hero Preview](./public/images/hero.png)
-
-<br/>
-
 **A stunning, production-ready SaaS website template** built with pure HTML, modern Tailwind CSS v4, and silky-smooth interactions.
 
 Designed for AI tools, agent platforms, developer products, and high-end SaaS brands.
@@ -54,29 +50,6 @@ Designed for AI tools, agent platforms, developer products, and high-end SaaS br
 
 ---
 
-## 🖼️ Screenshots
-
-<div align="center">
-
-### Hero & Navigation
-<img src="./public/images/shot1.png" width="80%" alt="Hero Section"/>
-
-<br/><br/>
-
-### Feature Cards & Sections
-<img src="./public/images/shot3.png" width="45%" alt="Cards"/>
-<img src="./public/images/shot4.png" width="45%" alt="More sections"/>
-
-<br/><br/>
-
-### Mobile Experience
-<img src="./public/images/shot2.png" width="30%" alt="Mobile"/>
-<img src="./public/images/shot5.webp" width="30%" alt="Mobile 2"/>
-
-</div>
-
----
-
 ## 🛠️ Tech Stack
 
 | Technology | Purpose |
@@ -104,11 +77,7 @@ Modern-Sass-/
 ├── index.html              # Main landing page
 ├── package.json            # Tailwind dependencies
 ├── public/
-│   └── images/             # All assets, logos, shots & banners
-│       ├── hero.png
-│       ├── logo.png
-│       ├── shot1.png ... shot5.webp
-│       └── articles/
+│   └── images/             # All assets, logos & banners
 ├── src/
 │   ├── css/
 │   │   ├── input.css       # Tailwind entry + custom utilities
