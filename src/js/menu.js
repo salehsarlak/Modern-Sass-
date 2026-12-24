@@ -1,6 +1,5 @@
 /* ======================= Popup's Functions ======================= */
 window.addEventListener('DOMContentLoaded', ()=>{
-
 const NavItem = document.querySelectorAll('.nav-item');
 
 NavItem.forEach((item)=>{
@@ -102,7 +101,7 @@ DeviceButton.addEventListener('click' , ()=>{
     DeviceMenu.classList.toggle('hidden');
 })
 
-close
+
 
     document.addEventListener('click' , (e)=>{
     if(!DeviceButton.contains(e.target) && !DeviceMenu.contains(e.target)){
@@ -147,3 +146,45 @@ window.addEventListener('DOMContentLoaded' , ()=>{
     window.addEventListener('scroll' , HandScroll);
 })
 
+/* ======================= Stack Cards ======================= */
+const MyCard = document.querySelectorAll('.MyCard');
+const CardNumber = document.querySelectorAll('.CardNumber');
+
+const handScrool = ()=>{
+    MyCard.forEach((card , index)=>{
+        const rect = card.getBoundingClientRect();
+        const stickyTop = parseInt(getComputedStyle(card).top);
+
+         if (rect.top <=  stickyTop + 5){
+            CardNumber.forEach((num , i)=>{
+                if( i === index){
+                    num.classList.replace('text-[#8d8d8d]' , 'text-white');
+                }else{
+                    num.classList.replace('text-white' , 'text-[#8d8d8d]');
+                };
+            });
+         };
+    })
+   
+
+};
+
+
+ 
+    window.addEventListener('scroll' , handScrool);
+    handScrool();
+
+    <div class="w-full mx-auto flex gap-[25px] justify-center items-center px-5 py-5">
+            <a target="_blank" href="https://github.com/salehsarlak" class="cursor-pointer text-[30px] text-[#959595] mb-[30px] transition-all duration-300 hover:text-white">
+                <i class="ri-github-fill"></i>
+            </a>
+            <a target="_blank" href="https://www.linkedin.com/in/salehsarlak" class="cursor-pointer text-[30px] text-[#959595] mb-[30px] transition-all duration-300 hover:text-white">
+                <i class="ri-linkedin-fill"></i>
+            </a>
+            <a target="_blank" href="https://www.instagram.com/ixxsaleh/" class="cursor-pointer text-[30px] text-[#959595] mb-[30px] transition-all duration-300 hover:text-white">
+                <i class="ri-instagram-line"></i>
+            </a>
+            <a target="_blank" href="https://x.com/salehhsarlak/" class="cursor-pointer text-[30px] text-[#959595] mb-[30px] transition-all duration-300 hover:text-white">
+                <i class="ri-twitter-x-fill"></i>
+            </a>
+        </div>
