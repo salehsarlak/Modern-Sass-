@@ -173,18 +173,3 @@ const handScrool = ()=>{
  
     window.addEventListener('scroll' , handScrool);
     handScrool();
-
-    <div class="w-full mx-auto flex gap-[25px] justify-center items-center px-5 py-5">
-            <a target="_blank" href="https://github.com/salehsarlak" class="cursor-pointer text-[30px] text-[#959595] mb-[30px] transition-all duration-300 hover:text-white">
-                <i class="ri-github-fill"></i>
-            </a>
-            <a target="_blank" href="https://www.linkedin.com/in/salehsarlak" class="cursor-pointer text-[30px] text-[#959595] mb-[30px] transition-all duration-300 hover:text-white">
-                <i class="ri-linkedin-fill"></i>
-            </a>
-            <a target="_blank" href="https://www.instagram.com/ixxsaleh/" class="cursor-pointer text-[30px] text-[#959595] mb-[30px] transition-all duration-300 hover:text-white">
-                <i class="ri-instagram-line"></i>
-            </a>
-            <a target="_blank" href="https://x.com/salehhsarlak/" class="cursor-pointer text-[30px] text-[#959595] mb-[30px] transition-all duration-300 hover:text-white">
-                <i class="ri-twitter-x-fill"></i>
-            </a>
-        </div>
