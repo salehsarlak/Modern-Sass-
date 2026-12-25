@@ -4,8 +4,8 @@
 
 ### A premium, dark-themed, glassmorphic landing page for AI Agent platforms
 
-[![Live Demo](https://img.shields.io/badge/🚀_Live_Demo-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://modern-sass-tarhfam.vercel.app)
-[![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/salehsarlak/Modern-Sass-)
+[![Live Demo](https://img.shields.io/badge/🚀_Live_Demo-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://salehsarlak.github.io/OpenBot-Consept/)
+[![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/salehsarlak/OpenBot-Consept)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
 [![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
 
@@ -70,7 +70,7 @@ Designed for AI tools, agent platforms, developer products, and high-end SaaS br
 
 ## 🚀 Live Preview
 
-> **[View Live Demo →](https://modern-sass-tarhfam.vercel.app)**
+> **[View Live Demo →](https://salehsarlak.github.io/OpenBot-Consept/)**
 
 Deployed on **Vercel** for blazing-fast global delivery.
 
