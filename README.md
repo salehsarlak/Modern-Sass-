@@ -12,7 +12,13 @@
 <br/>
 
 **A stunning, production-ready SaaS website template** built with pure HTML, modern Tailwind CSS v4, and silky-smooth interactions.
-
+<div align="center">
+  <img
+    src="image%20(6).jpg"
+    alt="OpenBot Hero Section"
+    width="100%"
+  />
+</div>
 Designed for AI tools, agent platforms, developer products, and high-end SaaS brands.
 
 </div>
